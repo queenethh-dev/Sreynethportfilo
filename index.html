@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a junior web developer and Computer Science student.">
+  <title>Chhoeun Sreynethh | Junior Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home">your<span>.</span>dev</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch theme">
+        <span id="themeIcon" aria-hidden="true">☾</span>
+        <span class="theme-label">Dark mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+        <p class="hello">Hello, I'm</p>
+        <h1>Chhoeun Sreynethh<span class="accent">.</span></h1>
+        <h2>Junior <span class="gradient-text">Web Developer</span></h2>
+        <p class="hero-description">I'm a Computer Science student building my skills in web development, programming, and database systems. I enjoy learning new things and staying up-to-date with the latest technologies from senior developers and turning ideas into useful digital experiences in new environments.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="social-line">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span>·</span>
+          <a href="mailto:chhoeunsreynethh@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative developer code card">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <pre><code><i>const</i> developer = {
+  name: <b>"Chhoeun Sreynethh"</b>,
+  role: <b>"Junior Web Developer"</b>,
+  learning: [
+    <em>"Python"</em>,
+    <em>"Databases"</em>,
+    <em>"Frontend"</em>
+  ],
+  mindset: <b>"Always learning, grateful for being given the opportunity to grow"</b>
+};
+
+developer.<u>build</u>();</code></pre>
+        </div>
+        <div class="floating-tag tag-one"> &lt;/&gt; HTML + CSS</div>
+        <div class="floating-tag tag-two">✦ Keep learning</div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container narrow">
+        <p class="section-kicker">ABOUT ME</p>
+        <h2 class="section-title">Curious mind.<br><span class="gradient-text">Growing developer.</span></h2>
+        <p class="body-copy">I'm currently studying Year 2 in Computer Science at the University of Technology and Entrepreneurship (UTE). Through my studies and personal practice, I've been learning programming, web technologies, and database fundamentals.</p>
+        <p class="body-copy">I'm at the beginning of my professional journey and looking for an opportunity to learn from an experienced team, strengthen my skills, and contribute to real projects.</p>
+        <div class="about-facts">
+          <div><strong>02</strong><span>Computer Science student</span></div>
+          <div><strong>∞</strong><span>Curiosity to learn</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="section-kicker">WHAT I WORK WITH</p>
+      <h2 class="section-title">My technical <span class="gradient-text">toolkit.</span></h2>
+      <p class="section-intro">The technologies and tools I've studied and practiced so far.</p>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming fundamentals and basic application development.</p><span class="level">Beginner</span></article>
+        <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3>HTML & CSS</h3><p>Building and styling the structure and layout of web pages.</p><span class="level">Beginner</span></article>
+        <article class="skill-card"><div class="skill-icon">PHP</div><h3>PHP</h3><p>Learning server-side programming and web application logic.</p><span class="level">Beginner</span></article>
+        <article class="skill-card"><div class="skill-icon">SQL</div><h3>SQL & Databases</h3><p>Database fundamentals and working with structured data.</p><span class="level">Beginner</span></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Development Tools</h3><p>Visual Studio Code and basic development workflows.</p><span class="level">Learning</span></article>
+        <article class="skill-card"><div class="skill-icon">MS</div><h3>Microsoft Tools</h3><p>Ms Word, Ms Excel, Ms PowerPoint.</p><span class="level">Medium</span></article>
+
+      </div>
+      <h3 class="section-subtitle">Other skills:</h3>
+      <p class ="accordion"> 
+        <ul>
+          <li>Sales skill</li>
+          <li>Skincare knowledge</li>
+          <li>Communication skills</li>
+          <li>A bit of marketing skill</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <p class="section-kicker">SELECTED WORK</p>
+        <h2 class="section-title">Projects I've <span class="gradient-text">worked on.</span></h2>
+        <p class="section-intro">that because i can not host my school project throught Github so i'll show it later🙏🏻</p>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="section-kicker">LEARNING JOURNEY</p>
+      <h2 class="section-title">Education & <span class="gradient-text">growth.</span></h2>
+      <class="timeline">
+        <div class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">Hight School</p><h3>Graduated from high school in 2024</h3> </p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div><p class="timeline-date">CURRENT</p><h3>University of Technology and Entrepreneurship (UTE)</h3><p class="timeline-subtitle">Bachelor's degree in Computer Science · Phnom Penh, Cambodia</p><p>Studying programming, computer fundamentals, databases, and web development.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-kicker">GET IN TOUCH</p>
+        <h2 class="section-title">Let's build something<br><span class="gradient-text">and grow together.</span></h2>
+        <p class="section-intro">I'm interested in junior web development opportunities and internships where I can keep learning and contribute to a team.</p>
+        <a class="button button-primary" href="mailto:chhoeunsreynethh@gmail.com">Email me <span>↗</span></a>
+        <div class="contact-details">
+          <a href="mailto:chhoeunsreynethh@gmail.com">chhoeunsreynethh@gmail.com</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">queenethh_dev ↗</a>
+          <span>Phnom Penh, Cambodia</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">your<span>.</span>dev</a><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
